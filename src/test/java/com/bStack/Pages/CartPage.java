@@ -61,6 +61,7 @@ public class CartPage {
 		System.out.println("Remaining items are:" +cart.size());
 	}
 	
+	//cart items
 	public int getAllCartItems() {
 		return cart.size();
 	}
