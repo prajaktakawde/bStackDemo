@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Suite name="Suite">
+	<test thread-count="5" name="test">
+	<classes>
+		<class name="com.bStack.Tests.LoginPageTestCase"></class>
+		<class name="com.bStack.Tests.CheckoutPageTestCase"></class>
+		<class name="CartPageTestCase"></class>
+	</classes>
+	</test>
+	</Suite>
